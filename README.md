@@ -36,15 +36,15 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <a href="https://github.com/VAPDMENL">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=VAPDMENL&cache_seconds=7200&layout=compact&theme=dark&border_radius=10" alt="VAPDMENL's GitHub Stats" />
+
   </a>
   <img src="https://streak-stats.demolab.com/?user=VAPDMENL&theme=dark&hide_border=true&cache_seconds=86400" alt="VAPDMENL's GitHub Streak" width="49%" />
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=VAPDMENL&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="do Ether Nunes Leite's GitHub Trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=VAPDMENL&theme=dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="" />
 </p>
 <p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=VAPDMENL&theme=dark&radius=10" alt="VAPDMENL's Activity Graph" />
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=VAPDMENL&theme=dark&radius=10" alt="" />
 </p>
 <p align="center">
   <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
@@ -69,7 +69,7 @@
 
 <p align="center">
   <a href="https://github.com/VAPDMENL">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VAPDMENL&langs_count=8&layout=compact&theme=dark&border_radius=10" alt="Top Languages" />
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VAPDMENL&langs_count=8&layout=compact&theme=dark&border_radius=10" alt="" />
   </a>
 </p>
 
